@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+h1, h2, h3, h4 {
+    font-family: "Italiana", sans-serif;
+}
+.first_screen {
+    padding-top: 30px;
+    background-color: #F1F6F8;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 1170px;
+    margin: 0 auto;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    width: 1170px;
+    align-items: center;
+    margin-bottom: 55px;
+}
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 550px;
+}
+.header h2 {
+    font-weight: 400;
+}
+.header span {
+    color: #69AE96;
+}
+ul a {
+    text-decoration: none;
+    font-size: 16px;
+    color: black;
+}
+.center {
+    align-items: center;
+}
+.text {
+    width: 542px;
+}
+h1 {
+    font-weight: 400;
+    font-size: 90px;
+    margin-bottom: 10px;
+}
+.text p {
+    color: #1F1F1F;
+    font-size: 20px;
+    width: 542px;
+    margin-bottom: 40px;
+}
+.text a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: #69AE96;
+    width: 357px;
+    text-align: center;
+    padding: 16px 8px;
+    border-radius: 40px;
+    display: block;
+}
+.second_screen {
+    margin-top: 100px;
+    background-color: #F5FCF8;
+    background-image: url(img/img_devices.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    padding: 140px 0;
+}
+.second_screen h2 {
+    font-size: 60px;
+    font-weight: 400;
+    color: #1F1F1F;
+    margin-bottom: 20px;
+}
+.second_screen p {
+    width: 660px;
+    font-size: 16px;
+     color: #1F1F1F;
+}
+.third_screen {
+    padding: 120px 0 190px;
+}
+.third_screen h2 {
+    text-align: center;
+  
+}
+.third_screen .container {
+    padding: 30px;
+    align-items: center;
+  
+}
+.review p {
+
+}
+
+
+.fourth_screen {
+    background-color: #F5F9FA;
+    padding: 120px 0;
+}
+
+.form {
+    width: 570px;
+}
+.form input, .form textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 16px;
+    border: 1px solid #C9CCD4;
+    border-radius: 6px;
+    padding: 18px 24px;
+}
+.form textarea {
+    height: 132px;
+    color: rgba(0, 0, 0, 0.50);
+}
+input[type="submit"] {
+    background-color: #69AE96;
+    width: 288px;
+    color: white;
+    font-size: 16px;
+    border-radius: 40px;
+    margin-top: 30px;
+    background-image: url(img/icons8-email-16.png);
+    background-repeat: no-repeat;
+    background-position: 55px;
+}
+.footer {
+    padding: 100px 0;
+
+}
+.footer h2 {
+    font-weight: 400;
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+.footer span {
+    color: #69AE96;
+}
+.footer ul {
+    margin: 0 auto;
+}
+.footer p {
+    text-align: center;
+    margin-top: 40px;
+    color: #1F1F1F;
+    font-size: 14px;
+}

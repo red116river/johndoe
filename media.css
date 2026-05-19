@@ -1,0 +1,11 @@
+@media screen and (max-width:992px) {
+    .container, .header {
+        width: 720px;
+    }
+    ul {
+        width: 500px;
+    }
+    .first_screen img {
+        width: 300px;
+    }
+}
